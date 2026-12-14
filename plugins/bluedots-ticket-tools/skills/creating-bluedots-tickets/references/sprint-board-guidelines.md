@@ -55,7 +55,8 @@ Filing tickets with Claude Code: install the **bluedots-ticket-tools** plugin, w
 |---|---|---|
 | **FN** Functional | Something a user can see or use | Invite aggregators, multi-language UI |
 | **TE** Technical | Platform engineering with no new user capability: refactors, performance, schemas, security, compliance, tech debt | Keycloak cutover, Maps compliance |
-| **OP** Operational | Releases, deployments, infra, deployment support, data fixes, CI, adopter docs | Release roll-out, client data clean-up |
+| **OP** Operational | Releases, deployments, infra, deployment support, data fixes, CI | Release roll-out, client data clean-up |
+| **Documentation** | Docs-site pages, adopter guides and runbooks (epic OP-DOCS) | Maps configuration page, Tata Cloud setup guide |
 | **DE** Design | Design or specification before building | Localisation data design |
 
 - **A support request that needs a code change** is an OP Task for the request plus an FN or TE ticket for the change.

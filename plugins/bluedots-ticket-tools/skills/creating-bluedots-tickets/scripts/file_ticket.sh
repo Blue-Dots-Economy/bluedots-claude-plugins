@@ -95,8 +95,9 @@ else
   [[ -z "$SPRINT_ENTRY" ]] || die "--sprint-entry needs --sprint (backlog tickets have neither)"
 fi
 
-# Category is mechanical from the epic prefix.
+# Category is mechanical from the epic prefix; OP-DOCS is the one exception.
 case "$EPIC" in
+  OP-DOCS) CATEGORY="Documentation" ;;
   FN-*) CATEGORY="Functional" ;;
   TE-*) CATEGORY="Technical" ;;
   OP-*) CATEGORY="Operational" ;;

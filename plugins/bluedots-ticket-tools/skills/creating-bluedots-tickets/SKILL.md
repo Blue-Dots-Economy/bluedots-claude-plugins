@@ -69,7 +69,7 @@ Team rules: `references/sprint-board-guidelines.md` in this skill (the same guid
 4. Unplanned OP support request → **Chore**
 5. Unplanned FN, TE or DE request → **Interrupt**
 
-**Category** follows the epic prefix: `FN-` Functional (something a user can see or use), `TE-` Technical (refactors, performance, schemas, security, compliance, tech debt), `OP-` Operational (releases, deployments, infra, support, data fixes, CI, adopter docs), `DE-` Design. Two rules decide the epic, and so the category:
+**Category** follows the epic prefix: `FN-` Functional (something a user can see or use), `TE-` Technical (refactors, performance, schemas, security, compliance, tech debt), `OP-` Operational (releases, deployments, infra, support, data fixes, CI), `DE-` Design. The one exception: `OP-DOCS` (docs-site pages, adopter guides, runbooks) is Category Documentation. Two rules decide the epic, and so the category:
 - **A bug** takes the epic and category of the feature it breaks.
 - **A support request that needs a code change** is an OP Task for the request plus an FN or TE ticket for the change.
 
@@ -128,7 +128,7 @@ Sub-epics exist when a parent hits GitHub's **100 sub-issue cap** (why FN-AI spl
 
 ## Epic codes
 
-Categories are **FN, TE, OP and DE** only.
+Categories are **FN, TE, OP and DE**, plus **Documentation** for `OP-DOCS`.
 
 `FN-` IAM, CONSENT, NOTIFY, ONBOARD, BULK, DISCOVER, ENGAGE, SUPPORT, DPDP, ACCESS, AI (→ AI-CORE, AI-REACH, AI-TRUST, AI-MEMORY, AI-KNOW), DEVKIT
 `TE-` PLATFORM, SCHEMA, PERF, DATA, OBS, DEBT, AUDIT, HARDEN
